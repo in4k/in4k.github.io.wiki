@@ -25,5 +25,5 @@ Over the last few years there have been a few seminars on 4KB intro development.
     * From demoscene.tv: [Seminar video](http://vod.demoscene.tv/demoscene.tv_seminar_4k_by_gargaj_seminar__main.nsv)
 
 ## 2004
-* (August) [Ideas and techniques for smaller executables](Ideas_and_techniques_for_smaller_executables_Seminar) by Muhmac / Freestyle
-* (September) [Cool Things in Small Spaces](Cool_Things_in_Small_Spaces_Seminar) by Polaris / Northern Dragons
+* (August) [Ideas and techniques for smaller executables](Ideas-and-techniques-for-smaller-executables-Seminar) by Muhmac / Freestyle
+* (September) [Cool Things in Small Spaces](Cool-Things-in-Small-Spaces-Seminar) by Polaris / Northern Dragons

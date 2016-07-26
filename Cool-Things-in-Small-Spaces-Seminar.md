@@ -1,3 +1,5 @@
+https://web.archive.org/web/20070919212324/http://in4k.untergrund.net/index.php?title=Cool_Things_in_Small_Spaces_Seminar
+
 Cool Things in Small Spaces Seminar
 The seminar "Cool Things in Small Spaces (The Art and Science of Intros and Bytetros)" was given by Polaris at Pilgrimage 2004. During the seminar, the first dedicated "4 KB intro creation kit" was distributed. Luckily all this content is available here!
 Note: Astute readers will notice that the in4k website appears very similar to the 4 KB Intro Resource Kit. This is because the kit formed the initial basis for the IN4K site. We hope the site will evolve with user contributions to make it an even better resource.

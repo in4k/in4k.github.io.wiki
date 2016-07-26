@@ -1,7 +1,7 @@
 # github Markdown clone
 2016-07-26 :: psenough
 
-Cloning old in4k.untergrund.net (based out of web.archive.org) on to github, for easier management, maintenance, ressurection and greater justice!
+Cloning old in4k.untergrund.net and in4k.northerndragons.ca (based out of web.archive.org references) on to a github wiki, for easier management, maintenance, ressurection and greater justice!
 
 # Qoob
 2010-10-15 :: tonic

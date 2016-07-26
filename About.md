@@ -18,4 +18,4 @@ The IN4K site is founded by:
 * Polaris of Northern Dragons.
 
 Additionally, number of people have helped to build the site:
-[List of contributors][list-of-contributors]
+[List of contributors](list-of-contributors)

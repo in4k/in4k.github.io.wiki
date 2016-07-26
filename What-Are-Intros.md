@@ -9,6 +9,7 @@ Essentially, demos "show off". They do so in usually one, two, or all three of t
 * They show off the creative abilities of the demo group (artists, musicians)
 * They show off the programmer's abilities (fast 3D shaded polygons,complex motion, etc.)
 Demos are an art form. They blend mathematics, programming skill, and creativity into something incredible to watch and listen to.
+
 ## Resources
 * PC demos faq [OldSchool] Circa 1998
     * URL: [http://www.oldskool.org/demos/pc/pcdemos.faq.html](http://www.oldskool.org/demos/pc/pcdemos.faq.html)

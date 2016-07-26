@@ -4,7 +4,7 @@ Over the last few years there have been a few seminars on 4KB intro development.
 
 ## 2010
 * "Music in 4 Kilobytes - Size Optimized Synthesizer Programming" by Ferris / YUP, held at The Gathering 2010.
-    * From YUP site: Download (pdf)
+    * From YUP site: [Download](ftp://ftp.untergrund.net/users/thygrion/sosp.zip) (pdf)
 
 ## 2007
 * 4kb intro seminar at Block Party 2007 by s_tec & Polaris

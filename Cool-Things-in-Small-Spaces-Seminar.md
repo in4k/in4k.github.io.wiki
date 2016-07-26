@@ -14,11 +14,11 @@ Note: Astute readers will notice that the in4k website appears very similar to t
 
 ## Seminar Productions Discussed (Click for details):
 ### 4KB INTROS:
-* [San Angeles Observation]
-* Smells Like Fish
-* Evolutio
-* 99 Beers
-* The Etherium
+* [San Angeles Observation](San Angeles Observation)
+* [Smells Like Fish](Smells Like Fish)
+* [Evolutio](Evolutio)
+* [99 Beers](99 Beers)
+* [The Etherium](The Etherium)
 ### 256 BYTETROS:
-* Dropz
-* Tube
+* [Dropz](Dropz)
+* [Tube](Tube)

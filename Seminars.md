@@ -9,9 +9,7 @@ Over the last few years there have been a few seminars on 4KB intro development.
 ## 2007
 * 4kb intro seminar at Block Party 2007 by s_tec & Polaris
     * Locally: [Seminar Package](ftp://ftp.untergrund.net/users/in4kadmin/files/block.party.2007_4k_seminar.zip)
-    * Presentation file is in power point and open office.
-        * Free Power Point Viewer: [Download](http://www.microsoft.com/downloads/details.aspx?FamilyId=428D5727-43AB-4F24-90B7-A94784AF71A4)
-        * Open Office Download: [Download](http://download.openoffice.org/)
+    * Presentation file is in power point and [open office](http://download.openoffice.org/).
 
 ## 2006
 * Linux 4k Intro Coding Seminar by Markku "Marq" Reunanen, held at Assembly 2006.

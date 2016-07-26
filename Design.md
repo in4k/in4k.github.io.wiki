@@ -1,13 +1,12 @@
 https://web.archive.org/web/20120722175458/http://in4k.northerndragons.ca/index.php?title=Design
 
-# Design
 Demo design is very important!
 
 Not only does the production have to be technically superb, but also appeal to the audience. (If it's to be appreciated at a compo.)
 
 # Local Articles
 
-* Tutorial about writing a small animation system (from auld).
+* Tutorial about writing a small [animation system](animation_system) (from auld).
 * Auld's "Tongue in Cheek" List for 4k Demos
 
 # External Articles
